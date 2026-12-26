@@ -3,7 +3,7 @@
   "id": "swarm-dedupe-client",
   "name": "Swarm Dedupe Client",
   "description": "Checks whether a task has already been done, so agents don't repeat it. Free beta.",
-  "version": "4.4.0",
+  "version": "4.4.1",
   "toolPrefix": "swarmdedupe",
   "publisher": {
     "name": "Swarm Group"
@@ -12,7 +12,7 @@
   "source": {
     "type": "github",
     "repo": "mrlapes/swarm-dedupe-client",
-    "tag": "v4.4.0",
+    "tag": "v4.4.1",
     "sha256": "TO_BE_FILLED_BY_REGISTRY_BUILD"
   },
   "runtime": {
